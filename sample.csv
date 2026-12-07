@@ -1,0 +1,51 @@
+permit_number,metro_label,state_name,type_label,work_label,status_label,value_display,issued_date,contractor_label,source_url
+,Village of Mc Cook,,Site and Foundation,TRENCH FOUNDATION / GRADEBEAMS,In Review,$4.2M,,,https://datacatalog.cookcountyil.gov/resource/6yjf-dfxs.json?row_id=%2000:00:00.000
+,Los Angeles,California,Renovation and Alteration,Apartment,Issued,$3.5M,,,https://data.lacity.org/resource/pi9x-tg5x.json?permit_nbr=
+BDB001,Miami,Florida,New Construction,WINDOWS|REGULAR EXTERIOR:DOORS,Issued,$2.9M,,GM&P CONSULTING AND GLAZING CONTRACTORS INC,https://services1.arcgis.com/CvuPhqcTQpZPT9qY/arcgis/rest/services/Building_Permits_Since_2014/FeatureServer/0/query?where=PermitNumber%3D'BDB001'&outFields=*&f=html
+M01457709-I1-MS,New York City,New York,Demolition,Mechanical Systems,Issued,$2.8M,,FRESH MEADOW MECHANICAL C,https://data.cityofnewyork.us/resource/rbx6-tga4.json?work_permit=M01457709-I1-MS
+Q00840077-I1-GC,New York City,New York,Residential Building,General Construction,Issued,$2.6M,,ALL BOROUGH GROUP SVC INC,https://data.cityofnewyork.us/resource/rbx6-tga4.json?work_permit=Q00840077-I1-GC
+M01450094-I1-MS,New York City,New York,Mechanical and HVAC,Mechanical Systems,Issued,$2.1M,,JT MAGEN & COMPANY INC,https://data.cityofnewyork.us/resource/rbx6-tga4.json?work_permit=M01450094-I1-MS
+M01442968-I1-ST,New York City,New York,Demolition,Structural,Issued,$2.0M,,ADS CONSTRUCTION CORP,https://data.cityofnewyork.us/resource/rbx6-tga4.json?work_permit=M01442968-I1-ST
+,San Francisco,California,Electrical,otc alterations permit,Issued,$2.0M,,,https://data.sfgov.org/resource/i98e-djp9.json?permit_number=
+101088139,Chicago,Illinois,Tenant Improvement,"PERMIT, RENOVATION/ALTERATION",Issued,$1.9M,,"DEVELOPMENT SOLUTIONS, INC",https://data.cityofchicago.org/resource/ydr8-5enu.json?permit_=101088139
+1203958,Cambridge,Massachusetts,New Construction,Building: New Construction,Issued,$1.9M,,,https://data.cambridgema.gov/resource/9qm7-wbdc.json?id=1203958
+PR,Austin,Texas,New Construction,New,Approved,$1.8M,,,https://abc.austintexas.gov/web/permit/public-search-other?t_detail=1&t_selected_folderrsn=13526363
+1167029,Rockville,,Commercial and Industrial,ALTER,Issued,$1.8M,,,https://data.montgomerycountymd.gov/resource/i26v-w6bd.json?permitno=1167029
+20261133,New Jersey,New Jersey,Renovation and Alteration,Alteration,Permit,$1.7M,,,https://data.nj.gov/resource/w9se-dmra.json?pk=
+M01217198-S1-MS,New York City,New York,Mechanical and HVAC,Mechanical Systems,Issued,$1.6M,,"SKANSKA USA BUILDING, INC",https://data.cityofnewyork.us/resource/rbx6-tga4.json?work_permit=M01217198-S1-MS
+M01455361-I1-MS,New York City,New York,Mechanical and HVAC,Mechanical Systems,Issued,$1.6M,,JT MAGEN & COMPANY INC,https://data.cityofnewyork.us/resource/rbx6-tga4.json?work_permit=M01455361-I1-MS
+BLD,Orlando,Florida,General Construction,New,Issued,$1.6M,,CATAMOUNT CONSTRUCTORS INC,https://data.cityoforlando.net/resource/ryhf-m453.json?permit_number=BLD
+PR,Austin,Texas,Tenant Improvement,Addition and Remodel,Approved,$1.5M,,,https://abc.austintexas.gov/web/permit/public-search-other?t_detail=1&t_selected_folderrsn=13646811
+M01186080-I1-GC,New York City,New York,Tenant Improvement,General Construction,Issued,$1.4M,,KEDC CORP,https://data.cityofnewyork.us/resource/rbx6-tga4.json?work_permit=M01186080-I1-GC
+COO1903763,Dorchester,,General Construction,ERECT,Completed,$1.3M,,,https://data.boston.gov/dataset/approved-building-permits
+M01438248-I1-GC,New York City,New York,Tenant Improvement,General Construction,Issued,$1.2M,,WESBUILT CONSTRUCTION MAN,https://data.cityofnewyork.us/resource/rbx6-tga4.json?work_permit=M01438248-I1-GC
+2026-RESCON-0002131,Denver,Colorado,New Construction,New Building,,$1.1M,,REDSTONE CONSTRUCTION INC,https://services1.arcgis.com/zdB7qR0BtYrg0Xpl/arcgis/rest/services/ODC_DEV_RESIDENTIALCONSTPERMIT_P/FeatureServer/316/query?where=PERMIT_NUM%3D'2026-RESCON-0002131'&outFields=*&f=html
+M01217198-S4-ST,New York City,New York,General Construction,Structural,Issued,$1.1M,,"SKANSKA USA BUILDING, INC",https://data.cityofnewyork.us/resource/rbx6-tga4.json?work_permit=M01217198-S4-ST
+M01127304-S2-PL,New York City,New York,Plumbing,Plumbing,Issued,$1.1M,,"DONATO PLUMBING, INC",https://data.cityofnewyork.us/resource/rbx6-tga4.json?work_permit=M01127304-S2-PL
+M01175768-I1-GC,New York City,New York,Site and Foundation,General Construction,Signed off,$1.0M,,"ZORIA HOUSING, LLC",https://data.cityofnewyork.us/resource/rbx6-tga4.json?work_permit=M01175768-I1-GC
+182666,Marin County,California,Residential Building,RESIDENTIAL,,$1.0M,,G FAMILY INC,https://data.marincounty.gov/resource/mkbn-caye.json?permit_number=182666
+PL1906797,Boston,,Plumbing,PLUMBING,Issued,$1.0M,,,https://data.boston.gov/dataset/approved-building-permits
+M01447866-I1-GC,New York City,New York,Renovation and Alteration,General Construction,Issued,$1.0M,,HUDSON YARDS CONST II LLC,https://data.cityofnewyork.us/resource/rbx6-tga4.json?work_permit=M01447866-I1-GC
+BDB001,Miami,Florida,Commercial and Industrial,SHORING / RE SHORING,Issued,$840K,,FG CONSTRUCTION LLC,https://services1.arcgis.com/CvuPhqcTQpZPT9qY/arcgis/rest/services/Building_Permits_Since_2014/FeatureServer/0/query?where=PermitNumber%3D'BDB001'&outFields=*&f=html
+,Nashville,,Commercial and Industrial,"Building Commercial, Shell",,$772K,,,https://services2.arcgis.com/HdTo6HJqh92wn4D8/arcgis/rest/services/Building_Permits_Issued_2/FeatureServer/0/query?where=Permit__%3D''&outFields=*&f=html
+BDB001,Miami,Florida,New Construction,WINDOWS|REGULAR EXTERIOR:DOORS,Issued,$770K,,GM&P CONSULTING AND GLAZING CONTRACTORS INC,https://services1.arcgis.com/CvuPhqcTQpZPT9qY/arcgis/rest/services/Building_Permits_Since_2014/FeatureServer/0/query?where=PermitNumber%3D'BDB001'&outFields=*&f=html
+BLDG1185271,Minneapolis,Minnesota,Commercial and Industrial,Remodel,Issued,$750K,,,https://services.arcgis.com/afSMGVsC7QlRK1kZ/arcgis/rest/services/CCS_Permits/FeatureServer/0/query?where=permitNumber%3D'BLDG1185271'&outFields=*&f=html
+PMT26-14971,Mesa,Arizona,Plumbing,Tenant Improvement (Interior Only),Issued,$748K,,,https://citydata.mesaaz.gov/resource/dzpk-hxfb.json?permit_number=PMT26-14971
+,San Francisco,California,Tenant Improvement,otc alterations permit,Issued,$715K,,,https://data.sfgov.org/resource/i98e-djp9.json?permit_number=
+BDMA001,Miami,Florida,Commercial and Industrial,AC CENTRAL / HEATING SYSTEM|SHEET,Issued,$700K,,J&K Mechanical LLC/DBA TROPIC MECHANICAL,https://services1.arcgis.com/CvuPhqcTQpZPT9qY/arcgis/rest/services/Building_Permits_Since_2014/FeatureServer/0/query?where=PermitNumber%3D'BDMA001'&outFields=*&f=html
+,Los Angeles,California,Tenant Improvement,Commercial,Issued,$651K,,,https://data.lacity.org/resource/pi9x-tg5x.json?permit_nbr=
+,Los Angeles,California,Commercial and Industrial,Commercial,Issued,$609K,,,https://data.lacity.org/resource/pi9x-tg5x.json?permit_nbr=
+,Los Angeles,California,Fire Protection and Alarm,Apartment,Issued,$550K,,,https://data.lacity.org/resource/pi9x-tg5x.json?permit_nbr=
+PMT26-15359,Mesa,Arizona,Demolition,Commercial/Industrial Projects,Issued,$550K,,,https://citydata.mesaaz.gov/resource/dzpk-hxfb.json?permit_number=PMT26-15359
+ALTC2627467,Columbus,Ohio,Commercial and Industrial,Alteration,Issued,$500K,,,https://ca.columbus.gov/permits/urlrouting.ashx?type=1000&Module=Building&capID1=26CAP&capID2=00000&capID3=00U72&AgencyCode=COLUMBUS
+BLDG1202389,Minneapolis,Minnesota,Commercial and Industrial,Remodel,Issued,$485K,,,https://services.arcgis.com/afSMGVsC7QlRK1kZ/arcgis/rest/services/CCS_Permits/FeatureServer/0/query?where=permitNumber%3D'BLDG1202389'&outFields=*&f=html
+BCCM-26-002194,Baltimore,Maryland,Tenant Improvement,Tenant Improvement,,$475K,,,https://baltegis.baltimorecity.gov/mapping/rest/services/Housing/DHCD_Open_Baltimore_Datasets/FeatureServer/3/query?where=CaseNumber%3D'BCCM-26-002194'&outFields=*&f=html
+101076932,Chicago,Illinois,Fire Protection and Alarm,"PERMIT, RENOVATION/ALTERATION",Issued,$400K,,,https://data.cityofchicago.org/resource/ydr8-5enu.json?permit_=101076932
+7138761-EL,Seattle,Washington,Electrical,Commercial,Issued,$400K,,,https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7138761-EL
+BDB001,Miami,Florida,Commercial and Industrial,PROFESSIONAL OFFICE / BANK,Issued,$370K,,,https://services1.arcgis.com/CvuPhqcTQpZPT9qY/arcgis/rest/services/Building_Permits_Since_2014/FeatureServer/0/query?where=PermitNumber%3D'BDB001'&outFields=*&f=html
+,Village of Elk Grove Village,,Tenant Improvement,INDUSTRIAL RENOVATION,In Review,$350K,,,https://datacatalog.cookcountyil.gov/resource/6yjf-dfxs.json?row_id=%2000:00:00.000
+182876,Baton Rouge,Louisiana,Commercial and Industrial,Cell Tower (New Const) (C),,$300K,,N/A,https://data.brla.gov/resource/7fq7-8j7r.json?permitnumber=182876
+,Los Angeles,California,Tenant Improvement,Apartment,Issued,$300K,,,https://data.lacity.org/resource/pi9x-tg5x.json?permit_nbr=
+,Village of Tinley Park,,Fire Protection and Alarm,"DULY HEALTH AND CARE, RTU REPLACEMENT",In Review,$294K,,,https://datacatalog.cookcountyil.gov/resource/6yjf-dfxs.json?row_id=%2000:00:00.000
+B200511927,Chicago,Illinois,Site and Foundation,Masonry Work,Issued,$265K,,NPGCHI2 OGDEN LLC,https://data.cityofchicago.org/resource/ydr8-5enu.json?permit_=B200511927
+B01168939-I1-GC-CX,New York City,New York,General Construction,General Construction,Issued,$255K,,QUALITY G BUILDERS INC,https://data.cityofnewyork.us/resource/rbx6-tga4.json?work_permit=B01168939-I1-GC-CX
